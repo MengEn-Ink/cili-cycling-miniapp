@@ -5,7 +5,7 @@
   "description": "锁定微信小程序上传客户端及其传递依赖",
   "license": "UNLICENSED",
   "dependencies": {
-    "miniprogram-ci": "2.1.48"
+    "miniprogram-ci": "2.1.49"
   },
   "overrides": {
     "@babel/core": "7.29.6",
